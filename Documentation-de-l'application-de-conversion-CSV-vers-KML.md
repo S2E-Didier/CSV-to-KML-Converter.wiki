@@ -1,4 +1,3 @@
-
 ### **Fonctionnalités de l'application :**
 
 -   **Conversion CSV vers KML** :
@@ -11,6 +10,7 @@
 -   **Gestion des horodatages** :
     
     -   Si le fichier CSV contient une colonne d'horodatage, les points peuvent être affichés chronologiquement dans le fichier KML. Cela permet de visualiser l'évolution des points au fil du temps.
+    -   **Support de multiples formats de date** : Les formats de date sont configurables en fonction de l'interface utilisateur (JJ/MM/AAAA ou MM/JJ/AAAA), permettant une flexibilité accrue dans la gestion des données.
 -   **Gestion des formats de coordonnées** :
     
     -   L'application supporte les coordonnées géographiques en format DMS (Degrés, Minutes, Secondes) et en format décimal. Elle gère également les coordonnées en format décimal avec des virgules comme séparateurs décimaux.
@@ -39,6 +39,7 @@
 -   **Sélections dans l'interface utilisateur** :
     
     -   **Relier les points** : Une case à cocher permet de choisir si les points doivent être reliés pour former un trajet dans le fichier KML généré.
+    -   **Format de date** : L'utilisateur peut choisir entre les formats JJ/MM/AAAA et MM/JJ/AAAA pour interpréter les dates dans le fichier CSV.
 
 ----------
 
